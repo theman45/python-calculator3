@@ -9,3 +9,11 @@ def test_subtract():
 
 def test_multiply():
     assert operations.multiply(2, 4) == 8
+
+def test_divide():
+    assert operations.divide(10, 2) == 5
+
+def test_divide_by_zero():
+    import pytest
+    with pytest.raises(ValueError):
+        operations.divide(5, 0)
